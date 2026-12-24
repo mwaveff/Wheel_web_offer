@@ -62,3 +62,10 @@ Format: 1080×1350 (4:5) for feed posts, 1080×1920 (9:16) for short-form video.
 git clone [https://github.com/mwaveff/Wheel_web_offer.git](https://github.com/mwaveff/Wheel_web_offer.git)
 cd Wheel_web_offer
 # open index.html in your browser
+```
+
+---
+
+## 👤 Author
+
+Nazar Vavryk, founder and developer at [Native Solutions](https://nativesolutions.dev/en/): websites, Telegram bots, AI agents and automation for small businesses.
